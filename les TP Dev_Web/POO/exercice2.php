@@ -13,6 +13,11 @@
         }
     }
     
-    class Voiture extends Vehicule
+    class Voiture extends Vehicule{
+        public string $marque;
+        public int $vitesseMax;
+        public int $nombrePortes:
+        
+    }
 
 ?>
